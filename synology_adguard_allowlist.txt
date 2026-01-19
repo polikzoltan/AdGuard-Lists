@@ -1,0 +1,17 @@
+! Title: Synology QuickConnect & Remote Services – AdGuard DNS Allowlist
+! Description: Minimal allowlist to ensure Synology QuickConnect and common remote-access/DDNS services resolve when using AdGuard (Home/DNS)
+! Generated: 2026-01-19 18:54:18Z (UTC)
+! Syntax: AdGuard DNS (adblock-style exception rules with @@)
+! Notes:
+!  - Keep this list above your blocklists in priority if your platform supports ordering.
+!  - You can optionally trim the broader entries (synology.com / synology.cn) if you prefer stricter scope.
+!  - This file does not open any ports; it only ensures DNS lookups are not blocked.
+
+@@||quickconnect.to^
+@@||account.synology.com^
+@@||account.synology.cn^
+@@||synology.me^
+@@||myds.me^
+@@||diskstation.me^
+@@||synology.com^
+@@||synology.cn^
